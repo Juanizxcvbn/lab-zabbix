@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="banner_gif.gif" alt="Lab Zabbix" width="850">
+  <img src="TU_GIF.gif" alt="Lab Zabbix" width="100%"><img width="498" height="269" alt="banner gif" src="https://github.com/user-attachments/assets/6dd08fd9-79af-46d7-a3b7-31fc228a9cec" />
+
 </p>
 <img width="480" height="258" alt="banner gif" src="https://github.com/user-attachments/assets/5cc668cf-1b61-418f-8ade-28a99ecd3522" />
 
