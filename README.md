@@ -49,7 +49,7 @@ Virtualizado en VirtualBox con adaptador puente.
 <img width="753" height="157" alt="image" src="https://github.com/user-attachments/assets/610287dd-84e1-4a10-b80c-a6599de29f79" />
 
 
----------> SE ARREGLA
+---------> RESOLUCION
 
 
 <img width="789" height="154" alt="image" src="https://github.com/user-attachments/assets/c1ac89bb-bacc-4fbc-a595-12d4bdc0a256" />
