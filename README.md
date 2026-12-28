@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="banner_gif.gif" alt="Lab Zabbix" width="480">
+  <img src="banner_gif.gif" alt="Lab Zabbix" width="850">
 </p>
+<img width="480" height="258" alt="banner gif" src="https://github.com/user-attachments/assets/5cc668cf-1b61-418f-8ade-28a99ecd3522" />
 
 # lab-zabbix
 Lab de monitoreo con Zabbix 7.0: agente en Windows Server, alertas y gestión de incidentes
