@@ -3,6 +3,8 @@
 <img width="480" height="258" alt="banner gif" src="https://github.com/user-attachments/assets/5bd26d09-8496-4fc3-90b5-1d85d3510a2d" />
 
 
+![Lab Zabbix](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=200&text=LAB%20ZABBIX&fontSize=70&fontColor=00f0ff)
+
 # lab-zabbix
 Lab de monitoreo con Zabbix 7.0: agente en Windows Server, alertas y gestión de incidentes
 
